@@ -1,0 +1,6 @@
+{
+  "name": "Mensch ärgere dich nicht",
+  "description": "Klassisches lokales Ludo-Brettspiel für bis zu 4 Spieler auf einem Gerät mit Auto-Modus, animiertem Würfel und Spielstatistik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

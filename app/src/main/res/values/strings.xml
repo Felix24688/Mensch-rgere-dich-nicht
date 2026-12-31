@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">Mensch ärgere dich nicht</string>
+    <string name="app_subtitle">Klassisches Brettspiel für bis zu 4 Spieler</string>
+
+    <!-- Navigation -->
+    <string name="nav_lobby">Spiel</string>
+    <string name="nav_board">Brett</string>
+    <string name="nav_stats">Statistik</string>
+
+    <!-- Lobby / Setup -->
+    <string name="lobby_start_game">Partie starten</string>
+    <string name="lobby_resume_game">Laufende Partie fortsetzen</string>
+    <string name="lobby_players_heading">Mitspieler wählen</string>
+    <string name="lobby_players_hint">Wähle 2 bis 4 Plätze am Spielbrett und passe die Namen an.</string>
+    <string name="lobby_known_players">Bekannte Spieler</string>
+    <string name="lobby_player_name_label">Spielername</string>
+    <string name="lobby_player_active">Aktiv</string>
+    <string name="lobby_player_inactive">Frei</string>
+    <string name="lobby_min_players_notice">Mindestens 2 Spieler erforderlich</string>
+    <string name="lobby_rules_button">Regeln</string>
+
+    <!-- Colors -->
+    <string name="color_red">Rot</string>
+    <string name="color_blue">Blau</string>
+    <string name="color_green">Grün</string>
+    <string name="color_yellow">Gelb</string>
+
+    <!-- Default player names -->
+    <string name="default_player_red">Spieler Rot</string>
+    <string name="default_player_blue">Spieler Blau</string>
+    <string name="default_player_green">Spieler Grün</string>
+    <string name="default_player_yellow">Spieler Gelb</string>
+
+    <!-- Game Screen -->
+    <string name="game_roll_dice">Würfeln</string>
+    <string name="game_rolling">Würfelt…</string>
+    <string name="game_auto_label">Auto</string>
+    <string name="game_auto_active_desc">Auto-Modus aktiv für %1$s</string>
+    <string name="game_auto_inactive_desc">Auto-Modus deaktiviert für %1$s</string>
+    <string name="game_turn_roll">%1$s ist am Zug – bitte würfeln</string>
+    <string name="game_turn_roll_attempts">%1$s darf würfeln (Versuch %2$d/3)</string>
+    <string name="game_turn_choose_piece">%1$s: Wähle eine Spielfigur</string>
+    <string name="game_turn_auto_choose">%1$s (Auto): Mehrere Züge möglich – bitte wählen</string>
+    <string name="game_turn_bonus_six">Sechs! %1$s darf noch einmal würfeln</string>
+    <string name="game_turn_no_moves">Kein Zug möglich – nächster Spieler</string>
+    <string name="game_turn_captured">%1$s schlägt %2$s!</string>
+    <string name="game_turn_entered_board">%1$s bringt eine Figur ins Spiel</string>
+    <string name="game_turn_reached_home">%1$s zieht ins Ziel!</string>
+    <string name="game_pieces_home_format">%1$d/4 im Ziel</string>
+    <string name="game_back_to_lobby">Zurück zur Lobby</string>
+    <string name="game_new_match_confirm_title">Aktuelle Partie beenden?</string>
+    <string name="game_new_match_confirm_body">Die laufende Partie wird verworfen und nicht in der Statistik gespeichert.</string>
+    <string name="game_confirm_yes">Ja, beenden</string>
+    <string name="game_confirm_cancel">Abbrechen</string>
+    <string name="game_pause">Pausieren</string>
+    <string name="game_resume">Fortsetzen</string>
+
+    <!-- Victory Overlay -->
+    <string name="victory_title">Herzlichen Glückwunsch!</string>
+    <string name="victory_winner_message">%1$s gewinnt die Partie!</string>
+    <string name="victory_duration_label">Spieldauer</string>
+    <string name="victory_turns_label">Züge</string>
+    <string name="victory_captures_label">Schläge</string>
+    <string name="victory_rematch">Revanche</string>
+    <string name="victory_view_stats">Zur Statistik</string>
+    <string name="victory_to_lobby">Zur Lobby</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Spielstatistik</string>
+    <string name="stats_subtitle">Alle abgeschlossenen Partien werden automatisch dokumentiert.</string>
+    <string name="stats_total_games">Partien</string>
+    <string name="stats_avg_duration">Ø Spieldauer</string>
+    <string name="stats_total_captures">Schläge</string>
+    <string name="stats_leaderboard_heading">Spieler-Bilanz</string>
+    <string name="stats_recent_matches_heading">Letzte Partien</string>
+    <string name="stats_wins_short">Siege</string>
+    <string name="stats_losses_short">Niederl.</string>
+    <string name="stats_win_rate_format">%1$d%% Siegquote</string>
+    <string name="stats_empty_title">Noch keine Partien gespielt</string>
+    <string name="stats_empty_body">Sobald eine Partie beendet wird, erscheinen hier Siege, Niederlagen und die durchschnittliche Spieldauer.</string>
+    <string name="stats_reset_button">Statistik zurücksetzen</string>
+    <string name="stats_reset_confirm_title">Statistik wirklich löschen?</string>
+    <string name="stats_reset_confirm_body">Alle gespeicherten Siege, Niederlagen und Spielzeiten werden unwiderruflich entfernt.</string>
+    <string name="stats_reset_confirm_action">Löschen</string>
+    <string name="stats_winner_badge">Sieger: %1$s</string>
+
+    <string name="game_history_empty">Noch keine Züge – viel Spaß!</string>
+
+    <!-- Rules Dialog -->
+    <string name="rules_dialog_title">Spielregeln</string>
+    <string name="rules_dialog_close">Verstanden</string>
+    <string name="rules_item_start_title">Ins Spiel kommen</string>
+    <string name="rules_item_start_body">Bei einer 6 kommt eine Figur aus dem Haus aufs Startfeld. Jeder Spieler hat pro Zug genau einen Würfelversuch – gelingt keine 6, ist direkt der nächste Spieler dran.</string>
+    <string name="rules_item_six_title">Sechs &amp; freies Startfeld</string>
+    <string name="rules_item_six_body">Jede 6 gibt einen Zusatzwurf. Das Startfeld muss nicht sofort geräumt werden: Hast du weitere Figuren auf dem Brett, entscheidest du frei, welche Figur zieht.</string>
+    <string name="rules_item_capture_title">Schlagen &amp; Ziel</string>
+    <string name="rules_item_capture_body">Landest du auf einer gegnerischen Figur, muss diese zurück ins Haus. Im eigenen Zielbereich darf nicht über eigene Figuren gesprungen werden.</string>
+    <string name="rules_item_auto_title">Auto-Modus pro Spieler</string>
+    <string name="rules_item_auto_body">Ist Auto aktiv, wird automatisch gewürfelt und ein eindeutiger Zug sofort ausgeführt. Gibt es mehrere Zugmöglichkeiten, wartet das Spiel auf deine Auswahl.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_illustration">Klassisches Holz-Spielbrett mit vier farbigen Spielfiguren und Würfel</string>
+    <string name="cd_dice_face">Würfel zeigt %1$d</string>
+    <string name="cd_board_canvas">Mensch ärgere dich nicht Spielbrett</string>
+</resources>
